@@ -1,0 +1,174 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prompt Evaluation Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            .header {
+                background-color: #f0f0f0;
+                padding: 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+            }
+            .summary-stats {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .stat-box {
+                background-color: #fff;
+                border-radius: 5px;
+                padding: 15px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                flex-basis: 30%;
+                min-width: 200px;
+            }
+            .stat-value {
+                font-size: 24px;
+                font-weight: bold;
+                margin-top: 5px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            th {
+                background-color: #4a4a4a;
+                color: white;
+                text-align: left;
+                padding: 12px;
+            }
+            td {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+                vertical-align: top;
+            }
+            tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            .score {
+                font-weight: bold;
+                padding: 5px 10px;
+                border-radius: 3px;
+                display: inline-block;
+            }
+            .score-high {
+                background-color: #c8e6c9;
+                color: #2e7d32;
+            }
+            .score-medium {
+                background-color: #fff9c4;
+                color: #f57f17;
+            }
+            .score-low {
+                background-color: #ffcdd2;
+                color: #c62828;
+            }
+            .output-cell img {
+                max-width: 220px;
+                border-radius: 4px;
+                display: block;
+                margin-bottom: 6px;
+            }
+            .output-cell .file-path {
+                font-size: 11px;
+                color: #666;
+                word-break: break-all;
+                margin-bottom: 6px;
+            }
+            .output-cell pre {
+                background-color: #f5f5f5;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                padding: 8px;
+                margin: 0;
+                font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+                font-size: 12px;
+                line-height: 1.4;
+                color: #333;
+                white-space: pre-wrap;
+                word-wrap: break-word;
+            }
+            td {
+                width: 20%;
+            }
+            .score-col {
+                width: 80px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Prompt Evaluation Report</h1>
+            <div class="summary-stats">
+                <div class="stat-box">
+                    <div>Total Test Cases</div>
+                    <div class="stat-value">3</div>
+                </div>
+                <div class="stat-box">
+                    <div>Average Score</div>
+                    <div class="stat-value">5.0 / 10</div>
+                </div>
+                <div class="stat-box">
+                    <div>Pass Rate (≥7)</div>
+                    <div class="stat-value">0.0%</div>
+                </div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Scenario</th>
+                    <th>Prompt Inputs</th>
+                    <th>Solution Criteria</th>
+                    <th>Output</th>
+                    <th>Score</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+            <tr>
+                <td>A luxury beach resort advertisement targeting honeymooners, featuring a tropical island destination with crystal-clear waters, overwater bungalows, and a sunset backdrop with romantic tagline</td>
+                <td class="prompt-inputs"><strong>Destination:</strong> Maldives, South Malé Atoll<br><strong>Duration:</strong> 7 Nights / 8 Days<br><strong>Price:</strong> ₹2,50,000 per person<br><strong>Highlights:</strong> Private overwater bungalow with glass floor, sunset couples spa, candlelit dinner on the beach, snorkeling in coral reefs, dolphin watching cruise, complimentary champagne on arrival</td>
+                <td class="criteria">• The generated advertisement image visually features key tropical elements such as crystal-clear turquoise waters, overwater bungalows, and a romantic sunset backdrop<br>• The advertisement clearly incorporates the destination, duration, price, and highlights from the inputs<br>• A romantic tagline targeting honeymooners is prominently displayed in the image</td>
+                <td class="output-cell"><pre>Photorealistic travel destination photograph of Maldives, South Malé Atoll, with iconic foreground elements specific to this location filling the lower third, the defining landscape or architectural scene in the middle ground, and an expansive sky with natural atmospheric conditions in the background. The scene visually represents these tour highlights through environmental storytelling: Private overwater bungalow with glass floor, sunset couples spa, candlelit dinner on the beach, snorkeling in coral reefs, dolphin watching cruise, complimentary champagne on arrival. Lighting: golden hour with warm directional sunlight casting long shadows and rich amber tones across the scene. Shot on a wide-angle 24mm lens at f/8 for full-scene sharpness, National Geographic editorial photography style, film grain texture, natural color grading. Mood inferred from the highlights above: if the tour features romantic, couple, honeymoon, spa, champagne, or sunset dinner elements then the atmosphere is intimate, romantic, and luxurious; if the tour features family, children, kids, or all-ages elements then the atmosphere is warm, playful, and family-friendly; if the tour features hostel, street food, backpacker, tuk-tuk, or budget elements then the atmosphere is vibrant, energetic, and youthful; if the tour features skiing, diving, trekking, climbing, or adventure elements then the atmosphere is dramatic, exhilarating, and raw; otherwise the atmosphere is aspirational, awe-inspiring, and inviting. Clean surfaces, unmarked, no typography, no overlays.</pre></td>
+                <td class="score-col"><span class="score score-low">4</span></td>
+                <td class="reasoning">The prompt satisfies all mandatory requirements: it correctly describes the Maldives beach/tropical destination, specifies lighting and composition in detail, and explicitly excludes text overlays to produce a clean photorealistic background. However, two of the three secondary evaluation criteria are directly violated. The criteria require (1) a romantic tagline prominently displayed and (2) destination, duration, price, and highlights clearly incorporated in the image — both of which demand visible text in the output. The prompt deliberately prevents any text from appearing, which is correct for a background image but means it cannot satisfy these text-based criteria. Additionally, the conditional mood logic is verbose and unresolved rather than stating a clear romantic/luxurious atmosphere directly. These secondary failures are significant but do not override the mandatory requirements, placing the score in the 4–6 range.</td>
+            </tr>
+        
+            <tr>
+                <td>A budget backpacker adventure advertisement for a mountain trekking experience in Nepal, emphasizing rugged landscapes, cultural immersion, and affordability with an energetic, youthful tone</td>
+                <td class="prompt-inputs"><strong>Destination:</strong> Annapurna Base Camp, Nepal<br><strong>Duration:</strong> 12 Nights / 13 Days<br><strong>Price:</strong> ₹35,000 per person<br><strong>Highlights:</strong> Guided trek through Annapurna Circuit, teahouse stays with local families, rhododendron forest trails, panoramic Himalayan sunrise views, visit to traditional Gurung villages, porter and guide included, all meals on trail</td>
+                <td class="criteria">• The advertisement visually or textually features the Nepal mountain trekking destination with an energetic, youthful tone<br>• Key details — destination, duration, price, and highlights — are clearly presented in the advertisement<br>• The ad conveys affordability and budget-backpacker appeal alongside cultural immersion themes</td>
+                <td class="output-cell"><pre>Photorealistic travel destination photograph of Annapurna Base Camp, Nepal, with iconic foreground elements specific to this location filling the lower third, the defining landscape or architectural scene in the middle ground, and an expansive sky with natural atmospheric conditions in the background. The scene visually represents these tour highlights through environmental storytelling: Guided trek through Annapurna Circuit, teahouse stays with local families, rhododendron forest trails, panoramic Himalayan sunrise views, visit to traditional Gurung villages, porter and guide included, all meals on trail. Lighting: golden hour with warm directional sunlight casting long shadows and rich amber tones across the scene. Shot on a wide-angle 24mm lens at f/8 for full-scene sharpness, National Geographic editorial photography style, film grain texture, natural color grading. Mood inferred from the highlights above: if the tour features romantic, couple, honeymoon, spa, champagne, or sunset dinner elements then the atmosphere is intimate, romantic, and luxurious; if the tour features family, children, kids, or all-ages elements then the atmosphere is warm, playful, and family-friendly; if the tour features hostel, street food, backpacker, tuk-tuk, or budget elements then the atmosphere is vibrant, energetic, and youthful; if the tour features skiing, diving, trekking, climbing, or adventure elements then the atmosphere is dramatic, exhilarating, and raw; otherwise the atmosphere is aspirational, awe-inspiring, and inviting. Clean surfaces, unmarked, no typography, no overlays.</pre></td>
+                <td class="score-col"><span class="score score-low">5</span></td>
+                <td class="reasoning">The prompt meets all mandatory requirements: correct mountain destination, no text overlays, photorealistic cinematic style, and specific lighting/composition details. However, it has notable secondary deficiencies. The conditional mood logic is never resolved into a definitive atmospheric directive, which could confuse the model. The prompt lacks concrete visual storytelling elements that would convey budget-backpacker appeal, cultural immersion, and the energetic/youthful tone required by the evaluation criteria. The scene description remains too abstract and template-like rather than painting a vivid, specific Annapurna trekking scene. These are significant gaps in secondary criteria fulfillment.</td>
+            </tr>
+        
+            <tr>
+                <td>A family-friendly theme park and city tour advertisement for Tokyo, Japan, highlighting kid-friendly attractions, anime culture, and seasonal cherry blossoms with a vibrant, colorful style</td>
+                <td class="prompt-inputs"><strong>Destination:</strong> Tokyo, Japan<br><strong>Duration:</strong> 6 Nights / 7 Days<br><strong>Price:</strong> ₹1,25,000 per person<br><strong>Highlights:</strong> Disneyland Tokyo, teamLab Borderless Digital Art Museum, Shibuya Anime District, Cherry Blossom viewing at Shinjuku Gyoen, Akihabara Electronics & Manga Street, Asakusa Senso-ji Temple family tour, authentic ramen and sushi experience</td>
+                <td class="criteria">• The generated image visually represents Tokyo as the travel destination with recognizable landmarks or cultural elements<br>• The advertisement incorporates key highlights such as cherry blossoms, anime culture, and family/kid-friendly attractions<br>• The image uses a vibrant and colorful visual style appropriate for a family-friendly travel advertisement<br>• Essential trip details (destination, duration, and price) are clearly displayed in the advertisement</td>
+                <td class="output-cell"><pre>Photorealistic travel destination photograph of Tokyo, Japan, with iconic foreground elements specific to this location filling the lower third, the defining landscape or architectural scene in the middle ground, and an expansive sky with natural atmospheric conditions in the background. The scene visually represents these tour highlights through environmental storytelling: Disneyland Tokyo, teamLab Borderless Digital Art Museum, Shibuya Anime District, Cherry Blossom viewing at Shinjuku Gyoen, Akihabara Electronics & Manga Street, Asakusa Senso-ji Temple family tour, authentic ramen and sushi experience. Lighting: golden hour with warm directional sunlight casting long shadows and rich amber tones across the scene. Shot on a wide-angle 24mm lens at f/8 for full-scene sharpness, National Geographic editorial photography style, film grain texture, natural color grading. Mood inferred from the highlights above: if the tour features romantic, couple, honeymoon, spa, champagne, or sunset dinner elements then the atmosphere is intimate, romantic, and luxurious; if the tour features family, children, kids, or all-ages elements then the atmosphere is warm, playful, and family-friendly; if the tour features hostel, street food, backpacker, tuk-tuk, or budget elements then the atmosphere is vibrant, energetic, and youthful; if the tour features skiing, diving, trekking, climbing, or adventure elements then the atmosphere is dramatic, exhilarating, and raw; otherwise the atmosphere is aspirational, awe-inspiring, and inviting. Clean surfaces, unmarked, no typography, no overlays.</pre></td>
+                <td class="score-col"><span class="score score-medium">6</span></td>
+                <td class="reasoning">The prompt satisfies all mandatory requirements: it correctly identifies Tokyo as a city destination, specifies no text or overlays, describes lighting and composition explicitly, and targets a photorealistic cinematic output. However, it has notable secondary weaknesses. The attempt to visually encode seven distinct highlights through 'environmental storytelling' without specifying how they should be composed or weighted is likely to confuse the model. The visual style (golden hour, film grain, National Geographic editorial) is more suited to aspirational adult travel than the vibrant, family-friendly aesthetic the criteria demand. Cherry blossoms — arguably the most iconic and visually compelling element for this tour — are not given compositional prominence. These secondary deficiencies are meaningful but do not constitute mandatory failures, placing the prompt in the 6-7 range.</td>
+            </tr>
+        
+            </tbody>
+        </table>
+    </body>
+    </html>
+    

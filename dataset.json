@@ -1,0 +1,48 @@
+[
+  {
+    "prompt_inputs": {
+      "Destination": "Maldives, South Mal\u00e9 Atoll",
+      "Duration": "7 Nights / 8 Days",
+      "Price": "\u20b92,50,000 per person",
+      "Highlights": "Private overwater bungalow with glass floor, sunset couples spa, candlelit dinner on the beach, snorkeling in coral reefs, dolphin watching cruise, complimentary champagne on arrival"
+    },
+    "solution_criteria": [
+      "The generated advertisement image visually features key tropical elements such as crystal-clear turquoise waters, overwater bungalows, and a romantic sunset backdrop",
+      "The advertisement clearly incorporates the destination, duration, price, and highlights from the inputs",
+      "A romantic tagline targeting honeymooners is prominently displayed in the image"
+    ],
+    "task_description": "Generate a travel advertisement image",
+    "scenario": "A luxury beach resort advertisement targeting honeymooners, featuring a tropical island destination with crystal-clear waters, overwater bungalows, and a sunset backdrop with romantic tagline"
+  },
+  {
+    "prompt_inputs": {
+      "Destination": "Annapurna Base Camp, Nepal",
+      "Duration": "12 Nights / 13 Days",
+      "Price": "\u20b935,000 per person",
+      "Highlights": "Guided trek through Annapurna Circuit, teahouse stays with local families, rhododendron forest trails, panoramic Himalayan sunrise views, visit to traditional Gurung villages, porter and guide included, all meals on trail"
+    },
+    "solution_criteria": [
+      "The advertisement visually or textually features the Nepal mountain trekking destination with an energetic, youthful tone",
+      "Key details \u2014 destination, duration, price, and highlights \u2014 are clearly presented in the advertisement",
+      "The ad conveys affordability and budget-backpacker appeal alongside cultural immersion themes"
+    ],
+    "task_description": "Generate a travel advertisement image",
+    "scenario": "A budget backpacker adventure advertisement for a mountain trekking experience in Nepal, emphasizing rugged landscapes, cultural immersion, and affordability with an energetic, youthful tone"
+  },
+  {
+    "prompt_inputs": {
+      "Destination": "Tokyo, Japan",
+      "Duration": "6 Nights / 7 Days",
+      "Price": "\u20b91,25,000 per person",
+      "Highlights": "Disneyland Tokyo, teamLab Borderless Digital Art Museum, Shibuya Anime District, Cherry Blossom viewing at Shinjuku Gyoen, Akihabara Electronics & Manga Street, Asakusa Senso-ji Temple family tour, authentic ramen and sushi experience"
+    },
+    "solution_criteria": [
+      "The generated image visually represents Tokyo as the travel destination with recognizable landmarks or cultural elements",
+      "The advertisement incorporates key highlights such as cherry blossoms, anime culture, and family/kid-friendly attractions",
+      "The image uses a vibrant and colorful visual style appropriate for a family-friendly travel advertisement",
+      "Essential trip details (destination, duration, and price) are clearly displayed in the advertisement"
+    ],
+    "task_description": "Generate a travel advertisement image",
+    "scenario": "A family-friendly theme park and city tour advertisement for Tokyo, Japan, highlighting kid-friendly attractions, anime culture, and seasonal cherry blossoms with a vibrant, colorful style"
+  }
+]
